@@ -1,0 +1,199 @@
+* {
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    font-weight: 700;
+}
+
+#main {
+    background-image: url(./event\ bg\ cover.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#clr {
+    background-color: rgba(0, 0, 0, 0.612);
+}
+
+#navitem {
+    color: white;
+}
+
+
+/* Welcome page */
+
+#welcome h1 {
+    color: rgb(255, 255, 255);
+    font-weight: 900;
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    font-size: 100px;
+    padding-left: 9rem;
+    padding-top: 3rem;
+}
+
+#welcome h2 {
+    color: rgb(255, 255, 255);
+    font-weight: 900;
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    font-size: 90px;
+    padding-left: 9rem;
+}
+
+#welcome p {
+    color: white;
+    font-size: 30px;
+    padding-left: 7rem;
+}
+
+#welcome button {
+    color: white;
+    font-weight: 900;
+    background-color: rgba(0, 0, 0, 0.591);
+    margin-left: 38rem;
+}
+
+#welcome button:hover {
+    color: black;
+    background-color: white;
+}
+
+#achievements {
+    color: white;
+}
+
+#achievements h1 {
+    font-size: 50px;
+    font-weight: 900;
+}
+
+#achievements p {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+#heading h1 {
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Poiret One", sans-serif;
+}
+
+#aboutcontent h6 {
+    font-size: 30px;
+    font-weight: 600;
+    color: rgb(216, 127, 11);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#aboutcontent p {
+    font-weight: 500;
+    font-size: 25px;
+    font-family: "Quicksand", sans-serif;
+}
+
+#ourvenue {
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Poiret One", sans-serif;
+}
+
+.card-title~.viewBtn {
+    color: black;
+    border-color: white;
+    font-family: "Quicksand", sans-serif;
+}
+
+.card-title~.viewBtn:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.card-title {
+    font-family: "Quicksand", sans-serif;
+}
+
+.card-text {
+    font-weight: 900;
+}
+
+#ourworks {
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Poiret One", sans-serif;
+}
+
+#contact {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp4xwuGEEacQ6CgyWJKbUbXU-juTv1yOvMzQ&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#contactus {
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Poiret One", sans-serif;
+}
+
+#contactinfo {
+    color: white;
+    padding: 30px;
+    margin-top: 1rem;
+    font-size: 20px;
+    font-weight: 900;
+    font-family: "Quicksand", sans-serif;
+}
+
+#clrr {
+    background-color: rgba(0, 0, 0, 0.806);
+}
+
+#contactform {
+    padding: 40px;
+}
+
+footer {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+footer .BTN {
+    background-color: rgb(225, 171, 9);
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+#navigation li {
+    list-style: none;
+}
+
+ul a {
+    color: white;
+}
+
+#icons {
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 200px;
+}
+
+#icons a {
+    color: white;
+}
+
+@media (max-width:720px) {
+    #welcome h1 {
+        font-size: 40px;
+    }
+    #welcome h2 {
+        font-size: 40px;
+    }
+    #aboutcontent p {
+        font-size: 10px;
+    }
+    #aboutcontent h1 {
+        font-size: 40px;
+    }
+    #aboutcontent h6 {
+        font-size: 18px;
+    }
+}
